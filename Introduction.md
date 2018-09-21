@@ -1,8 +1,7 @@
 # Football table tennis
 
 
-![img](http://footballtabletennis.oss-cn-beijing.aliyuncs.com/icon-1024.png)
-
+![img](http://footballtabletennis.oss-cn-beijing.aliyuncs.com/icon-83.5%402x.png)
 
 This is a very interesting game where you can play while you are bored or on the way to work.
 
